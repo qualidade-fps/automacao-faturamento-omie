@@ -3,6 +3,8 @@
 Script em Google Apps Script que atualiza contratos na Omie a partir da planilha de faturamento.
 Função principal: **`importar_layout`**.
 
+> 📍 **Onde fica o código-fonte:** na planilha, menu **Extensões → Apps Script**. Abra o editor e execute a função principal **`importar_layout`**.
+
 ---
 
 ## Abas utilizadas
